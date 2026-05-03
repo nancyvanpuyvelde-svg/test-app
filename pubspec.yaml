@@ -1,0 +1,12 @@
+name: test_app
+description: Taxi tracker
+version: 1.0.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  geolocator: ^10.1.0
+  flutter_local_notifications: ^17.0.0
